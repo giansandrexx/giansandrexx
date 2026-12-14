@@ -1,94 +1,75 @@
-<div align="center">
+<h1 align="center">Hi, I'm Gian Sandrex 👋</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00FF41&background=0D1117&center=true&vCenter=true&width=700&height=60&lines=%3E+Hello%2C+World!+I'm+Gian+Sandrex;%3E+Full-Stack+Developer;%3E+PHP+%7C+JS+%7C+Flutter+%7C+Firebase;%3E+Building+things+that+ship+%F0%9F%9A%80" alt="Typing SVG" />
+<p align="center">
+  Full-Stack Developer &nbsp;•&nbsp; Web &amp; Mobile &nbsp;•&nbsp; Philippines 🇵🇭
+</p>
 
-</div>
-
----
-
-```bash
-gian@sandrex:~$ whoami
-Gian Sandrex
-
-gian@sandrex:~$ cat about.txt
-```
-
-```yaml
-name:      Gian Sandrex
-role:      Full-Stack Developer (Web + Mobile)
-location:  Philippines 🇵🇭
-education: BSIT
-building:  Web systems, dashboards, and Flutter mobile apps
-focus:     Clean backends, fast UIs, systems that actually get used
-status:    [■■■■■■■■■□] compiling new projects...
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&labelColor=F7DF1E&color=F7DF1E" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square" />
+</p>
 
 ---
 
-```bash
-gian@sandrex:~$ ls ./tech-stack
-```
+## 👨‍💻 About Me
 
-### 🖥️ Frontend
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=646CFF)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0D1117?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
+I build and maintain web and mobile systems from the database all the way to the user interface. I enjoy turning real business problems into clean, reliable software, from dashboards and management systems to mobile apps.
 
-### ⚙️ Backend & Database
-![PHP](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=777BB4)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![Firebase](https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-
-### 📱 Mobile
-![Flutter](https://img.shields.io/badge/Flutter-0D1117?style=for-the-badge&logo=flutter&logoColor=02569B)
-![Dart](https://img.shields.io/badge/Dart-0D1117?style=for-the-badge&logo=dart&logoColor=0175C2)
-
-### 🧰 Tools
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![XAMPP](https://img.shields.io/badge/XAMPP-0D1117?style=for-the-badge&logo=xampp&logoColor=FB7A24)
-![Postman](https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37)
+- 🎓 BSIT graduate background (OOP, databases, mobile computing, networking, systems analysis)
+- 🛠️ Working across PHP + MySQL backends, JavaScript / React frontends, and Flutter mobile apps
+- 🚀 Always learning, always shipping
+- 📫 Open to collaborations and new opportunities
 
 ---
 
-```bash
-gian@sandrex:~$ ./github-stats --user YOUR_USERNAME
-```
+## 🧰 Tech Stack
 
-<div align="center">
+**Frontend**
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&border_color=00FF41&hide_border=false" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&border_color=00FF41" />
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,bootstrap" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&border=00FF41" />
+**Backend & Databases**
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,mysql,firebase,sqlite" />
+</p>
+
+**Mobile**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux,vercel,netlify" />
+</p>
+
+**Hardware & IoT** *(optional, remove if not used)*
+
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino" />
+</p>
 
 ---
 
-```bash
-gian@sandrex:~$ ping contact
-```
+## 📫 Let's Connect
 
-<div align="center">
+<p>
+  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge" /></a>
+  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge" /></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+  <a href="https://facebook.com/YOUR_FACEBOOK"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge" /></a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/YOUR_USERNAME)
-[![Email](https://img.shields.io/badge/Email-00FF41?style=for-the-badge&logo=gmail&logoColor=black)](mailto:YOUR_EMAIL@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=black)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Facebook](https://img.shields.io/badge/Facebook-00FF41?style=for-the-badge&logo=facebook&logoColor=black)](https://facebook.com/YOUR_FACEBOOK)
+---
 
-</div>
-
-```bash
-gian@sandrex:~$ echo "Thanks for visiting!" && exit
-Thanks for visiting!
-```
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF41&height=100&section=footer" />
-</div>
+<p align="center">
+  <i>"Code is like humor. When you have to explain it, it's bad."</i>
+</p>
