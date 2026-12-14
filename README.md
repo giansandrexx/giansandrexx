@@ -63,7 +63,7 @@ I build web and mobile systems end to end, from the database and API to the inte
 </p>
 
 <p align="center">
-  <a href="https://codeigniter.com"><img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" /></a>
+  <a href="https://codeigniter.com" title="CodeIgniter"><img src="https://cdn.simpleicons.org/codeigniter/EF4223" width="52" height="52" alt="CodeIgniter" title="CodeIgniter" /></a>
 </p>
 
 <p align="center"><sub><b>React Native · Flutter · Vue · React</b></sub></p>
@@ -101,9 +101,9 @@ I build web and mobile systems end to end, from the database and API to the inte
 </p>
 
 <p align="center">
-  <a href="https://railway.com"><img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" /></a>
-  <a href="https://render.com"><img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" alt="Render" /></a>
-  <a href="https://claude.ai"><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" /></a>
+  <a href="https://railway.com" title="Railway"><img src="https://cdn.simpleicons.org/railway/FFFFFF" width="52" height="52" alt="Railway" title="Railway" /></a>
+  <a href="https://render.com" title="Render"><img src="https://cdn.simpleicons.org/render/46E3B7" width="52" height="52" alt="Render" title="Render" /></a>
+  <a href="https://claude.ai" title="Claude"><img src="https://cdn.simpleicons.org/claude/D97757" width="52" height="52" alt="Claude" title="Claude" /></a>
 </p>
 
 </details>
