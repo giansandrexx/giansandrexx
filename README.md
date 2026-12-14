@@ -1,11 +1,3 @@
-<p align="center">
-  <img src="./banner.svg" alt="Gian Sandrex" width="100%" />
-</p>
-
-<p align="center"><b>Developer</b> · Web &amp; Mobile · Philippines 🇵🇭</p>
-
----
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00d4ff&height=220&section=header&text=Gian%20Sandrex&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%C2%B7%20Web%20%26%20Mobile%20%C2%B7%20Philippines&descSize=18&descAlignY=60" width="100%" alt="Gian Sandrex" />
@@ -92,24 +84,3 @@ I build web and mobile systems end to end, from the database and API to the inte
 </details>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gian&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027" alt="Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gian&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027" alt="Top Languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gian&theme=tokyonight&hide_border=true&background=0f2027" alt="Streak" />
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:2c5364,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
-
-</div>
