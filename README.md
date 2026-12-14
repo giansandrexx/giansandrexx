@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./banner.svg" alt="Gian Sandrex" width="100%" />
+</p>
+
+<p align="center"><b>Developer</b> · Web &amp; Mobile · Philippines 🇵🇭</p>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00d4ff&height=220&section=header&text=Gian%20Sandrex&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%C2%B7%20Web%20%26%20Mobile%20%C2%B7%20Philippines&descSize=18&descAlignY=60" width="100%" alt="Gian Sandrex" />
