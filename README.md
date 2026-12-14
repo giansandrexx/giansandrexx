@@ -68,7 +68,6 @@ I build web and mobile systems end to end, from the database and API to the inte
 
 <p align="center">
   <a href="https://www.mysql.com" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" width="52" height="52" alt="MySQL" title="MySQL" /></a>
-  <a href="https://mariadb.org" title="MariaDB"><img src="https://skillicons.dev/icons?i=mariadb" width="52" height="52" alt="MariaDB" title="MariaDB" /></a>
   <a href="https://www.sqlite.org" title="SQLite"><img src="https://skillicons.dev/icons?i=sqlite" width="52" height="52" alt="SQLite" title="SQLite" /></a>
   <a href="https://www.mongodb.com" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb" width="52" height="52" alt="MongoDB" title="MongoDB" /></a>
   <a href="https://firebase.google.com" title="Firebase"><img src="https://skillicons.dev/icons?i=firebase" width="52" height="52" alt="Firebase" title="Firebase" /></a>
@@ -86,7 +85,6 @@ I build web and mobile systems end to end, from the database and API to the inte
   <a href="https://cloud.google.com" title="Google Cloud"><img src="https://skillicons.dev/icons?i=gcp" width="52" height="52" alt="Google Cloud" title="Google Cloud" /></a>
   <a href="https://vercel.com" title="Vercel"><img src="https://skillicons.dev/icons?i=vercel" width="52" height="52" alt="Vercel" title="Vercel" /></a>
   <a href="https://www.docker.com" title="Docker"><img src="https://skillicons.dev/icons?i=docker" width="52" height="52" alt="Docker" title="Docker" /></a>
-  <a href="https://developer.apple.com/xcode" title="Xcode"><img src="https://skillicons.dev/icons?i=xcode" width="52" height="52" alt="Xcode" title="Xcode" /></a>
   <a href="https://developer.android.com/studio" title="Android Studio"><img src="https://skillicons.dev/icons?i=androidstudio" width="52" height="52" alt="Android Studio" title="Android Studio" /></a>
   <a href="https://code.visualstudio.com" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="52" height="52" alt="VS Code" title="VS Code" /></a>
   <a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git" width="52" height="52" alt="Git" title="Git" /></a>
