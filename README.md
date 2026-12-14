@@ -1,16 +1,12 @@
 # Hi, I'm Gian Sandrex 👋
 
-**Full-Stack Developer** · Web & Mobile · Philippines 🇵🇭
+**Developer** · Web & Mobile · Philippines 🇵🇭
 
 ---
 
 ## 👨‍💻 About Me
 
 I build web and mobile systems end to end, from the database and API to the interface people use. I like turning real business problems into clean, reliable software.
-
-- 🎓 BSIT background (OOP, databases, mobile computing, networking, systems analysis)
-- 🛠️ Core stack: PHP, Laravel, JavaScript, React, Flutter, Firebase
-- 🚀 Always learning, always shipping
 
 ---
 
