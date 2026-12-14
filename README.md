@@ -1,4 +1,6 @@
-# Hi, I'm Gian Sandrex 👋
+<h1 align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=2500&pause=1500&color=58A6FF&vCenter=true&width=520&height=70&lines=Gian+Sandrex" alt="Gian Sandrex" />
+</h1>
 
 **Developer** · Web & Mobile · Philippines 🇵🇭
 
