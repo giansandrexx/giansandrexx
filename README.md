@@ -38,6 +38,9 @@ I build web and mobile systems end to end, from the database and API to the inte
   <a href="https://www.php.net" title="PHP"><img src="https://skillicons.dev/icons?i=php" width="52" height="52" alt="PHP" title="PHP" /></a>
   <a href="https://dart.dev" title="Dart"><img src="https://skillicons.dev/icons?i=dart" width="52" height="52" alt="Dart" title="Dart" /></a>
   <a href="https://kotlinlang.org" title="Kotlin"><img src="https://skillicons.dev/icons?i=kotlin" width="52" height="52" alt="Kotlin" title="Kotlin" /></a>
+  <a href="https://learn.microsoft.com/dotnet/csharp" title="C#"><img src="https://skillicons.dev/icons?i=cs" width="52" height="52" alt="C#" title="C#" /></a>
+  <a href="https://isocpp.org" title="C++"><img src="https://skillicons.dev/icons?i=cpp" width="52" height="52" alt="C++" title="C++" /></a>
+  <a href="https://en.cppreference.com/w/c" title="C"><img src="https://skillicons.dev/icons?i=c" width="52" height="52" alt="C" title="C" /></a>
 </p>
 
 </details>
@@ -56,6 +59,11 @@ I build web and mobile systems end to end, from the database and API to the inte
   <a href="https://fastapi.tiangolo.com" title="FastAPI"><img src="https://skillicons.dev/icons?i=fastapi" width="52" height="52" alt="FastAPI" title="FastAPI" /></a>
   <a href="https://tailwindcss.com" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind" width="52" height="52" alt="Tailwind CSS" title="Tailwind CSS" /></a>
   <a href="https://getbootstrap.com" title="Bootstrap"><img src="https://skillicons.dev/icons?i=bootstrap" width="52" height="52" alt="Bootstrap" title="Bootstrap" /></a>
+  <a href="https://pytorch.org" title="PyTorch"><img src="https://skillicons.dev/icons?i=pytorch" width="52" height="52" alt="PyTorch" title="PyTorch" /></a>
+</p>
+
+<p align="center">
+  <a href="https://codeigniter.com"><img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" /></a>
 </p>
 
 <p align="center"><sub><b>React Native · Flutter · Vue · React</b></sub></p>
@@ -92,17 +100,10 @@ I build web and mobile systems end to end, from the database and API to the inte
   <a href="https://www.postman.com" title="Postman"><img src="https://skillicons.dev/icons?i=postman" width="52" height="52" alt="Postman" title="Postman" /></a>
 </p>
 
-</details>
-
-<details open>
-<summary><b>🔌 APIs &amp; Protocols</b></summary>
-<br/>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/REST%20API-0f2027?style=for-the-badge&logo=fastapi&logoColor=00d4ff" alt="REST API" />
-  <img src="https://img.shields.io/badge/JSON-0f2027?style=for-the-badge&logo=json&logoColor=00d4ff" alt="JSON" />
-  <img src="https://img.shields.io/badge/Webhooks-0f2027?style=for-the-badge&logo=webhook&logoColor=00d4ff" alt="Webhooks" />
-  <img src="https://img.shields.io/badge/HTTP%2FHTTPS-0f2027?style=for-the-badge&logo=letsencrypt&logoColor=00d4ff" alt="HTTP/HTTPS" />
+  <a href="https://railway.com"><img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" /></a>
+  <a href="https://render.com"><img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" alt="Render" /></a>
+  <a href="https://claude.ai"><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" /></a>
 </p>
 
 </details>
