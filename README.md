@@ -26,5 +26,5 @@ I build web and mobile systems end to end, from the database and API to the inte
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="./tech-stack.svg" alt="Tech Stack" width="100%" />
+  <img src="./tech-bg.svg" alt="Tech Stack" width="100%" />
 </p>
