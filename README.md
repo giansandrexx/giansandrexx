@@ -6,12 +6,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00d4ff&height=220&section=header&text=Gian%20Sandrex&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%C2%B7%20Web%20%26%20Mobile%20%C2%B7%20Philippines&descSize=18&descAlignY=60" width="100%" alt="Gian Sandrex" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Web+%26+Mobile+Systems+Builder;PHP+%7C+Flutter+%7C+React+%7C+Firebase;Turning+business+problems+into+clean+software" alt="Typing animation" />
-</a>
-
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=gian&label=Profile%20Views&color=00d4ff&style=for-the-badge)
