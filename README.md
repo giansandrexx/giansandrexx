@@ -24,9 +24,12 @@ I build web and mobile systems end to end, from the database and API to the inte
 
 ## 🧰 Tech Stack
 
+<p align="center">
+  <img src="./tech-bg.svg" alt="Tech Stack" width="100%" />
+</p>
+
 <details open>
 <summary><b>💻 Languages</b></summary>
-<br/>
 
 <p align="center">
   <a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML"><img src="https://skillicons.dev/icons?i=html" width="52" height="52" alt="HTML" title="HTML" /></a>
